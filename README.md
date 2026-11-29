@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/01-capa-readme-1280x640.png" alt="Capa do Brasileirão XI com identidade visual do projeto e uma formação tática de futebol" width="100%" />
+  <img src="images/01-capa-readme-1280x640.png" alt="Capa do Brasileirão XI com identidade visual do projeto e uma formação tática de futebol" width="100%" />
 </p>
 
 ---
@@ -40,7 +40,7 @@ O projeto foi desenvolvido com React e TypeScript, priorizando uma interface res
 Apresentação do projeto, acesso à criação de escalações e seleção entre as quatro categorias disponíveis.
 
 <p align="center">
-  <img src="docs/images/02-pagina-inicial-escuro-2880x2728.png" alt="Página inicial do Brasileirão XI no tema escuro" width="100%" />
+  <img src="images/02-pagina-inicial-escuro-2880x2728.png" alt="Página inicial do Brasileirão XI no tema escuro" width="100%" />
 </p>
 
 ### 2. Página inicial — Tema claro
@@ -48,7 +48,7 @@ Apresentação do projeto, acesso à criação de escalações e seleção entre
 A mesma experiência de entrada com o tema claro, mantendo a identidade visual e a navegação da aplicação.
 
 <p align="center">
-  <img src="docs/images/03-pagina-inicial-claro-2880x1582.png" alt="Página inicial do Brasileirão XI no tema claro" width="100%" />
+  <img src="images/03-pagina-inicial-claro-2880x1582.png" alt="Página inicial do Brasileirão XI no tema claro" width="100%" />
 </p>
 
 ### 3. Montagem da escalação
@@ -56,7 +56,7 @@ A mesma experiência de entrada com o tema claro, mantendo a identidade visual e
 Seleção da formação tática e preenchimento das posições no campo. O painel lateral reúne o resumo da equipe, os jogadores a reposicionar, a escolha do treinador e as menções honrosas.
 
 <p align="center">
-  <img src="docs/images/04-montagem-do-campo-3208x3019.png" alt="Tela de montagem da escalação com formação, campo, jogadores, treinador e menções honrosas" width="100%" />
+  <img src="images/04-montagem-do-campo-3208x3019.png" alt="Tela de montagem da escalação com formação, campo, jogadores, treinador e menções honrosas" width="100%" />
 </p>
 
 ### 4. Categorias de seleção
@@ -64,7 +64,7 @@ Seleção da formação tática e preenchimento das posições no campo. O paine
 Quatro maneiras de avaliar a temporada: Os Melhores, Os Piores, Decepções e Surpresas.
 
 <p align="center">
-  <img src="docs/images/05-categorias-2880x960.png" alt="Cartões das quatro categorias de seleção do Brasileirão XI" width="100%" />
+  <img src="images/05-categorias-2880x960.png" alt="Cartões das quatro categorias de seleção do Brasileirão XI" width="100%" />
 </p>
 
 ### 5. Experiência em dispositivos móveis
@@ -72,7 +72,7 @@ Quatro maneiras de avaliar a temporada: Os Melhores, Os Piores, Decepções e Su
 Interface adaptada para smartphones, incluindo a página inicial, a escolha de categorias e a montagem do time.
 
 <p align="center">
-  <img src="docs/images/06-celulares-2880x1620(2).png" alt="Demonstração do Brasileirão XI em telas de smartphones" width="100%" />
+  <img src="images/06-celulares-2880x1620.png" alt="Demonstração do Brasileirão XI em telas de smartphones" width="100%" />
 </p>
 
 ### 6. Cartão personalizado para compartilhamento
@@ -80,7 +80,7 @@ Interface adaptada para smartphones, incluindo a página inicial, a escolha de c
 Ao concluir uma seleção, o usuário pode gerar um cartão em PNG com os jogadores posicionados no campo, escudos dos clubes, formação, treinador e informações da escalação.
 
 <p align="center">
-  <img src="docs/images/brasileirao-xi-goats(1).png" alt="Cartão de escalação personalizado do Brasileirão XI com onze jogadores em campo" width="100%" />
+  <img src="images/brasileirao-xi-goats.png" alt="Cartão de escalação personalizado do Brasileirão XI com onze jogadores em campo" width="100%" />
 </p>
 
 ---
